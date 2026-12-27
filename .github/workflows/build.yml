@@ -20,7 +20,7 @@ jobs:
       - name: Install
         run: npm install --no-audit --no-fund
       - name: Add Android
-        run: npx cap add android
+        run: npx cap add android && mkdir -p assets && cp icon-*.png splash*.png assets/
       - name: Make icon and splash (pink, no black)
         run: npx @capacitor/assets generate --android --iconBackgroundColor '#FF5CA0' --iconBackgroundColorDark '#FF5CA0' --splashBackgroundColor '#FF5CA0' --splashBackgroundColorDark '#FF5CA0'
       - name: Use the square icon (no round icon)
