@@ -1,0 +1,9 @@
+{
+  "appId": "com.littlegenius.school",
+  "appName": "Little Genius School",
+  "webDir": "www",
+  "server": { "androidScheme": "https" },
+  "plugins": {
+    "SplashScreen": { "launchShowDuration": 1200, "backgroundColor": "#FF5CA0", "showSpinner": false }
+  }
+}
